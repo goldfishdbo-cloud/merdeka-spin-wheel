@@ -1,0 +1,8 @@
+{
+  "name": "spin-wheel-merdeka-2025-fresh2",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  }
+}
